@@ -1,0 +1,7 @@
+variant,frame_acc,none_pct,segments,reps_exact_of_18
+argmax only,0.964,0.0,4.667,10
++ merge short,0.965,0.0,4.333,10
++ none (motion only),0.948,1.65,4.833,11
++ none (conf 0.6),0.943,3.317,4.0,16
++ none (conf 0.7),0.922,5.717,4.333,16
++ none (conf 0.8),0.902,8.533,4.5,14

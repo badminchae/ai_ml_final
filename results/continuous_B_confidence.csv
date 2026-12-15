@@ -1,0 +1,6 @@
+threshold,correct_windows_to_none_%,wrong_windows_to_none_%
+0.5,0.0,0.0
+0.6,1.0,33.3
+0.7,2.0,58.3
+0.8,3.3,83.3
+0.9,5.9,91.7

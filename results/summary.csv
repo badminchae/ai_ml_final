@@ -1,0 +1,6 @@
+exp,fold_by,cv_acc_mean,cv_acc_std,cv_acc_worst,cv_macro_f1,final_val_loss_mean,final_train_loss_mean
+exp0_original_holdout,holdout,1.0,,1.0,1.0,0.0002,0.0
+exp1_session_cv,session,1.0,0.0,1.0,1.0,0.0001,0.0
+exp2_place_cv,place,0.198,0.176,0.074,0.19,1.4701,0.0001
+exp3_flip_aug,place,0.826,0.043,0.796,0.81,0.3738,0.0
+exp4_yaw_norm,place,0.984,0.023,0.967,0.976,0.0394,0.0001

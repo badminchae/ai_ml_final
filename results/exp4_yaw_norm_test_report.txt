@@ -1,0 +1,9 @@
+              precision    recall  f1-score   support
+
+     bicycle      1.000     0.950     0.974        20
+      crunch      1.000     1.000     1.000        28
+    legraise      0.973     1.000     0.986        36
+
+    accuracy                          0.988        84
+   macro avg      0.991     0.983     0.987        84
+weighted avg      0.988     0.988     0.988        84

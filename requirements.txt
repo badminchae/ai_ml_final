@@ -1,0 +1,12 @@
+numpy==2.0.2
+pandas==2.3.3
+scipy==1.13.1
+matplotlib==3.9.4
+scikit-learn==1.6.1
+torch==2.8.0
+mediapipe==0.10.14
+protobuf==4.25.9
+opencv-python==5.0.0.93
+pillow==11.3.0
+imageio-ffmpeg==0.6.0
+tqdm==4.70.1

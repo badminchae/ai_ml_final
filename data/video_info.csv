@@ -1,0 +1,8 @@
+session,place,light,outfit,head_direction,note
+1,place1,day,outfit1,A,crunch/legraise re-filmed; bicycle 10 reps
+2,place1,day,outfit2,A,
+3,place1,night,outfit2,A,
+4,place1,night,outfit3,A,
+5,place2,day,outfit3,B (opposite),
+6,place2,night,outfit1,B (opposite),bicycle 9 reps
+random_test_01,place3,medium,outfit4,A,crunch 3 -> bicycle 6 -> legraise 3 (final test only)

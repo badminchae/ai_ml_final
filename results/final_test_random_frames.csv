@@ -1,0 +1,5 @@
+part,frames,correct_%,bicycle_%,crunch_%,legraise_%,none_%
+crunch (0.0-10.0 s),300,100.0,0.0,100.0,0.0,0.0
+bicycle (19.0-26.0 s),210,100.0,100.0,0.0,0.0,0.0
+legraise (38.0-48.0 s),300,100.0,0.0,0.0,100.0,0.0
+between / after exercises (no label given),940,,11.9,3.2,23.7,61.2

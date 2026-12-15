@@ -1,0 +1,4 @@
+video,windows,window_acc,video_pred,confidence,correct
+bicycle_test_01,20,0.95,bicycle,0.946,True
+crunch_test_01,28,1.0,crunch,0.999,True
+legraise_test_01,36,1.0,legraise,1.0,True

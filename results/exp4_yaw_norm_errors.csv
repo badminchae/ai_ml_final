@@ -1,0 +1,13 @@
+val_group,class,session,window,start_sec,pred,p_bicycle,p_crunch,p_legraise,correct,torso_lift_cm,shoulder_gap_cm,n_windows
+1,crunch,1,4,2.0,bicycle,0.671,0.328,0.0,False,12.4,10.4,32
+1,crunch,1,5,2.5,bicycle,0.632,0.368,0.0,False,12.7,9.4,32
+1,crunch,1,10,5.0,bicycle,0.55,0.45,0.0,False,11.7,10.1,32
+1,crunch,1,11,5.5,bicycle,0.7,0.3,0.0,False,13.1,9.0,32
+1,crunch,1,12,6.0,bicycle,0.511,0.489,0.0,False,11.3,9.3,32
+1,crunch,1,16,8.0,bicycle,0.737,0.263,0.0,False,12.6,10.4,32
+1,crunch,1,17,8.5,bicycle,0.684,0.316,0.0,False,12.7,9.9,32
+1,crunch,1,23,11.5,bicycle,0.54,0.46,0.0,False,12.1,9.7,32
+1,crunch,1,27,13.5,bicycle,0.598,0.402,0.0,False,11.7,10.5,32
+1,crunch,1,28,14.0,bicycle,0.926,0.074,0.0,False,13.3,10.4,32
+1,crunch,1,29,14.5,bicycle,0.891,0.109,0.0,False,12.9,10.2,32
+1,crunch,1,30,15.0,bicycle,0.737,0.262,0.0,False,10.7,10.8,32

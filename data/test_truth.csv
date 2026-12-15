@@ -1,0 +1,7 @@
+video,exercise,start_sec,end_sec,reps
+crunch_test_01,crunch,,,5
+legraise_test_01,legraise,,,5
+bicycle_test_01,bicycle,,,10
+random_test_01,crunch,0,10,3
+random_test_01,bicycle,19,26,6
+random_test_01,legraise,38,48,3

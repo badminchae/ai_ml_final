@@ -1,0 +1,8 @@
+label,start_sec,end_sec,reps,mean_conf
+crunch,0.0,11.0,3,0.985
+legraise,11.0,12.7,0,0.938
+none,12.7,17.83,0,0.971
+bicycle,17.83,28.57,7,0.966
+none,28.57,35.6,0,1.0
+legraise,35.6,51.33,4,1.0
+none,51.33,58.33,0,1.0
